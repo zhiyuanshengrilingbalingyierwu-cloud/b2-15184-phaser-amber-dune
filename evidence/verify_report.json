@@ -1,0 +1,70 @@
+{
+  "problem_id": 15184,
+  "target": "reference",
+  "passed": true,
+  "timestamp": "2026-12-30T14:11:24.095Z",
+  "seed": 42,
+  "canvas_variance": 600.76,
+  "console_errors": [],
+  "page_errors": [],
+  "checks_passed": 14,
+  "checks_total": 14,
+  "checks": [
+    {
+      "check": "REQ-01: Zero console/page errors on boot (console=[], page=[])",
+      "passed": true
+    },
+    {
+      "check": "REQ-01: Canvas non-black variance > 100 (actual=600.8)",
+      "passed": true
+    },
+    {
+      "check": "REQ-01/REQ-18: Title mode with seed=42",
+      "passed": true
+    },
+    {
+      "check": "REQ-01/REQ-02: Enter starts in Oasis Camp",
+      "passed": true
+    },
+    {
+      "check": "REQ-11/REQ-13: NPC dialogue unlocked & M toggles minimap",
+      "passed": true
+    },
+    {
+      "check": "REQ-09: Key F fires pulse radar with strong nearby signal",
+      "passed": true
+    },
+    {
+      "check": "REQ-10: Key E excavates buried shard (collected=1)",
+      "passed": true
+    },
+    {
+      "check": "REQ-15: Key P pauses expedition",
+      "passed": true
+    },
+    {
+      "check": "REQ-15: Simulation ticks frozen while paused",
+      "passed": true
+    },
+    {
+      "check": "REQ-17: Key V toggles audio mute cleanly",
+      "passed": true
+    },
+    {
+      "check": "REQ-07: Oasis well refills hydration to 100",
+      "passed": true
+    },
+    {
+      "check": "REQ-10/REQ-14: All 5 shards collected and Pyramid Gate opens victory (shards=5, mode=victory)",
+      "passed": true
+    },
+    {
+      "check": "REQ-15: Key R cleanly resets shards, hydration, and rescues",
+      "passed": true
+    },
+    {
+      "check": "REQ-01: Zero console/page errors across full E2E",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "version": "1.0.0",
+  "title": "Amber Dune Expedition",
+  "world": {
+    "width": 60,
+    "height": 60,
+    "tileSize": 32,
+    "fixedDt": 0.016666666666666666,
+    "baseSpeedTilesPerSec": 5.2,
+    "exploreRadius": 7,
+    "radarRevealRadius": 14,
+    "radarScaleTiles": 12,
+    "radarCooldownSec": 1.2,
+    "interactRadius": 2.2,
+    "digRadius": 1.8,
+    "gateRadius": 2.2
+  },
+  "hydration": {
+    "max": 100,
+    "rescueRestore": 75,
+    "baseDrainPerSec": 3.4
+  },
+  "biomes": {
+    "oasis": {
+      "name": "绿洲营地",
+      "speedFactor": 1.0,
+      "drainFactor": 0.0,
+      "color": "#5f8f52"
+    },
+    "canyon": {
+      "name": "砂岩峡谷",
+      "speedFactor": 0.85,
+      "drainFactor": 1.0,
+      "color": "#b86b3a"
+    },
+    "observatory": {
+      "name": "风蚀观星台",
+      "speedFactor": 0.9,
+      "drainFactor": 1.1,
+      "color": "#a88f68"
+    },
+    "saltflat": {
+      "name": "白盐碱地",
+      "speedFactor": 1.15,
+      "drainFactor": 1.35,
+      "color": "#d8d3c5"
+    }
+  },
+  "spawn": { "x": 12, "y": 12 },
+  "gate": { "x": 46, "y": 46, "name": "琥珀遗迹大门" },
+  "wells": [
+    { "id": "well_camp", "name": "营地椰林主井", "x": 14, "y": 11 },
+    { "id": "well_canyon", "name": "赤崖渗水泉", "x": 44, "y": 14 },
+    { "id": "well_south", "name": "盐湖边缘古井", "x": 15, "y": 45 }
+  ],
+  "npcs": [
+    {
+      "id": "npc_lin",
+      "name": "林博士（首席考古官）",
+      "x": 10,
+      "y": 13,
+      "biome": "oasis",
+      "clueShardId": "shard_oasis",
+      "dialogue": "欢迎入队！绿洲边缘东南浅丘下有微弱星盘回波，先用 F 脉冲扫描并按 E 挖掘，随时回水井补水！"
+    },
+    {
+      "id": "npc_tariq",
+      "name": "塔里克（峡谷测绘员）",
+      "x": 38,
+      "y": 14,
+      "biome": "canyon",
+      "clueShardId": "shard_canyon",
+      "dialogue": "砂岩峡谷路面阻力偏大（0.85x），但东北岩拱附近埋着第二枚星盘碎片，东侧有赤崖渗水泉可补给。"
+    },
+    {
+      "id": "npc_mira",
+      "name": "米拉（盐湖地质师）",
+      "x": 16,
+      "y": 40,
+      "biome": "saltflat",
+      "clueShardId": "shard_saltflat",
+      "dialogue": "白盐碱地平整好走（1.15x），但烈日脱水极快（1.35x）！西南结晶盆地里藏着一枚完整星盘碎片。"
+    },
+    {
+      "id": "npc_chen",
+      "name": "陈工（观星台机械师）",
+      "x": 40,
+      "y": 44,
+      "biome": "observatory",
+      "clueShardId": "shard_observatory",
+      "dialogue": "集齐全部 5 枚星盘碎片就能解封东南方的琥珀遗迹大门！观星台柱廊南北两侧各有一枚遗落碎片。"
+    }
+  ],
+  "shards": [
+    { "id": "shard_oasis", "name": "绿洲晨星碎片", "biome": "oasis", "baseX": 19, "baseY": 16 },
+    { "id": "shard_canyon", "name": "赤岩日晷碎片", "biome": "canyon", "baseX": 48, "baseY": 18 },
+    { "id": "shard_saltflat", "name": "白盐天球碎片", "biome": "saltflat", "baseX": 19, "baseY": 49 },
+    { "id": "shard_observatory", "name": "风蚀黄道碎片", "biome": "observatory", "baseX": 37, "baseY": 49 },
+    { "id": "shard_sanctum", "name": "琥珀极星碎片", "biome": "observatory", "baseX": 50, "baseY": 38 }
+  ]
+}

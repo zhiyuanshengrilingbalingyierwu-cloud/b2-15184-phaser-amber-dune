@@ -1,0 +1,222 @@
+{
+  "problem_id": 15184,
+  "title": "Amber Dune Expedition",
+  "engine": "Phaser 3 (Phaser.CANVAS)",
+  "generated_at": "2026-12-30T14:11:28.587Z",
+  "required_elements_checked": 22,
+  "rubric_items_count": 28,
+  "secret_scan_hits": 0,
+  "file_count": 42,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 50,
+      "sha256": "6180399c93be9a40d805b413b0b7d3ad5badbdfe8ba3d051729ab38699b26fe2"
+    },
+    {
+      "path": "01_prompt/requirement.md",
+      "bytes": 6159,
+      "sha256": "927bb62dc9ae525e1a5155e326dbc339a6779986eda10a13b6a7d5ff6d204912"
+    },
+    {
+      "path": "02_starter/index.html",
+      "bytes": 534,
+      "sha256": "2fc3ef64e212b5e79446562066aae39484c602a713bebd0e5e978e021646c08e"
+    },
+    {
+      "path": "02_starter/package-lock.json",
+      "bytes": 36500,
+      "sha256": "eb3abbab572dd4330d3f26e09ddde6c8830838cc752b738dd36682c5a4f3fc2c"
+    },
+    {
+      "path": "02_starter/package.json",
+      "bytes": 335,
+      "sha256": "5860e5ef94033812f15d3212e315571ac67999eb74235ec09be2b3de5105227a"
+    },
+    {
+      "path": "02_starter/src/data/desertConfig.json",
+      "bytes": 3255,
+      "sha256": "a6fcf51b3eaf72fd2ecc82c585ac0b70518b21cee674720d7de1de208c453b6f"
+    },
+    {
+      "path": "02_starter/src/main.ts",
+      "bytes": 1398,
+      "sha256": "0a103dc42f6e641a91ff67890b96b76a0b184dd0a84c215a2e77cf13bd99154e"
+    },
+    {
+      "path": "02_starter/tsconfig.json",
+      "bytes": 416,
+      "sha256": "836420910175594d85e68d08011fc055774a44c4cc1aa8e84e48a88ce4c712e3"
+    },
+    {
+      "path": "02_starter/vite.config.ts",
+      "bytes": 218,
+      "sha256": "e729fbe992c4ab8bdbbc11a8429e9cd711d644f77b99b5bd985998ee339eb975"
+    },
+    {
+      "path": "03_reference_solution/BUILD_AND_RUN.md",
+      "bytes": 862,
+      "sha256": "b780f581ae86ddcba27e44e9a6a317717a39d667872f808d991eaea8274662c5"
+    },
+    {
+      "path": "03_reference_solution/index.html",
+      "bytes": 2660,
+      "sha256": "9b571dec030d774fcf3398f85a19a6ce4b536b051447403d10eefda70571fddd"
+    },
+    {
+      "path": "03_reference_solution/package-lock.json",
+      "bytes": 36504,
+      "sha256": "0fc253280abdbde332c07c15a2d7e1a08f1f6b6651d663e724ec4fac800ad5f5"
+    },
+    {
+      "path": "03_reference_solution/package.json",
+      "bytes": 337,
+      "sha256": "605cfdb75844e9519952499a09c463b5e42a297af97efb9d8646317f3f2d42b6"
+    },
+    {
+      "path": "03_reference_solution/src/audio/DesertSynthAudio.ts",
+      "bytes": 3358,
+      "sha256": "ecb410f8d3687ca36e90d1d2fc6dbb0a7d543b9e6bc1c751758788ebe754f4c1"
+    },
+    {
+      "path": "03_reference_solution/src/data/desertConfig.json",
+      "bytes": 3255,
+      "sha256": "a6fcf51b3eaf72fd2ecc82c585ac0b70518b21cee674720d7de1de208c453b6f"
+    },
+    {
+      "path": "03_reference_solution/src/main.ts",
+      "bytes": 689,
+      "sha256": "8519e706469352a1d4a8ceac1876a8d85ca49bbc1a1b0468c901ff33757042e7"
+    },
+    {
+      "path": "03_reference_solution/src/scenes/ExpeditionScene.ts",
+      "bytes": 19975,
+      "sha256": "9c9d1ba8df5aa2db8063de77b15e8e31023a3931e4db5ad76e2a316c3aef707b"
+    },
+    {
+      "path": "03_reference_solution/src/sim/DesertExploreSim.ts",
+      "bytes": 14720,
+      "sha256": "15f24abd99182fa3d5808b93cf3546fe38aaeab4c6660afc2d06562cd9c729c7"
+    },
+    {
+      "path": "03_reference_solution/src/sim/rng.ts",
+      "bytes": 717,
+      "sha256": "c42ab37fdbeb406ee98f6ccf6c9bd06a07b393fe73a49d880ecd3f4c08fd8fd2"
+    },
+    {
+      "path": "03_reference_solution/src/sim/types.ts",
+      "bytes": 2236,
+      "sha256": "0dcc53c3e456811a27726b90f5846f5c7a469bde0ec3cbf4a88e047de04c6e40"
+    },
+    {
+      "path": "03_reference_solution/src/world/DesertMap.ts",
+      "bytes": 4850,
+      "sha256": "383d0162dd926366cb1f58f2c5f25fcb99e16496565ec242da1f7cbd78c83fc9"
+    },
+    {
+      "path": "03_reference_solution/tsconfig.json",
+      "bytes": 516,
+      "sha256": "af35d768d20ff6084a0013d72ba708163188c9faaa62c9cd8cbd7c4356a5e4a7"
+    },
+    {
+      "path": "03_reference_solution/vite.config.ts",
+      "bytes": 224,
+      "sha256": "4cccf80fffa19b968d67452f3fea1608d3f345d67814c4dd764cd4d115aa42f5"
+    },
+    {
+      "path": "04_verification/agent_playtest/PLAYTEST_GUIDE.md",
+      "bytes": 2157,
+      "sha256": "ed635d94a4f2e7c88e1b256a112090430fe47fe5ba53e126b7281c303c6c8320"
+    },
+    {
+      "path": "04_verification/agent_playtest/rubric.json",
+      "bytes": 5990,
+      "sha256": "ced896d52628ee163e3bd2fce2e8159bce7fc7e207aab4b735607eb4978f9341"
+    },
+    {
+      "path": "04_verification/executable_tests/package-lock.json",
+      "bytes": 53489,
+      "sha256": "fe0d0bdd33e585e7e1a6adbe84c9bffc7cfcb30f63c8e839f3525fa77b4f7f8b"
+    },
+    {
+      "path": "04_verification/executable_tests/package.json",
+      "bytes": 296,
+      "sha256": "af7832ec494529c6006cc19e36f69b919e37031527b5440ebfe09ab472e6d484"
+    },
+    {
+      "path": "04_verification/executable_tests/scripts/run_e2e.mjs",
+      "bytes": 11632,
+      "sha256": "2a8c63e7c27c059150bd1a2ad12dd045c6bf2afd9bba93867bcf6ab9b393b7e2"
+    },
+    {
+      "path": "04_verification/executable_tests/tests/unit.test.ts",
+      "bytes": 5362,
+      "sha256": "638c7c6921c83ed6b4f2c5775e44730053f46074e7bde0b47188dd51625d2f4e"
+    },
+    {
+      "path": "04_verification/executable_tests/vitest.config.ts",
+      "bytes": 156,
+      "sha256": "c45bcd010feebb4d7fc0e3d94311c01249294f04057cf93e5e150dfb2e4975cb"
+    },
+    {
+      "path": "04_verification/verify_manifest.mjs",
+      "bytes": 4649,
+      "sha256": "5caeba50259356796ad6a8958ff3c2bdc0564ad99a5d84493e3eb529d023aeb7"
+    },
+    {
+      "path": "05_bonus_records/ai_dev_trajectory.md",
+      "bytes": 1152,
+      "sha256": "7215737b90021b2181cfcbeb16e2835c28b86a6cd379a79a71e88def422ff248"
+    },
+    {
+      "path": "05_bonus_records/design_revisions.md",
+      "bytes": 1491,
+      "sha256": "23ef70d79c2a8d386957b884dfcceb167cd54e6b4fab0cf07843ebc4fa2058f2"
+    },
+    {
+      "path": "05_bonus_records/playtest_feedback.md",
+      "bytes": 1266,
+      "sha256": "4e90ce1b3fcecd321f76e2b304960ec42f0303b64973e99ca073bc9380297770"
+    },
+    {
+      "path": "evidence/01_title.png",
+      "bytes": 29669,
+      "sha256": "aca6e8c343a20468bc147dda031663fe2157a2136ef5b96f8e20807e15610bf1"
+    },
+    {
+      "path": "evidence/02_oasis_minimap.png",
+      "bytes": 33934,
+      "sha256": "273df4a7f8a496579f4d48cca5396bda5b99051c05fb0dc37b383788e5b0e252"
+    },
+    {
+      "path": "evidence/03_radar_excavate.png",
+      "bytes": 31998,
+      "sha256": "011bb01ee17e5205385369d55df0f3cdd2185e36f99283abd965678de150d00c"
+    },
+    {
+      "path": "evidence/04_pyramid_victory.png",
+      "bytes": 29580,
+      "sha256": "d2c0194d5e835899c95698cf25f9fad122d9537df4d92abe0350bb1b4831f86d"
+    },
+    {
+      "path": "evidence/verify_report.json",
+      "bytes": 1721,
+      "sha256": "68b8d4839e0c84b98c7131805afc0a95e0b2bc5e5bb8c2789d5463c269ae1497"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1628,
+      "sha256": "7fb3b828327ef7b25f76581014a0cf28d950a9e8ebbb289ec8f3f9d8866e49a7"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "bytes": 3154,
+      "sha256": "0bc6b59365817e03c2a7b605bcbb66400f2a61dc7abf0b60798c103b2043689a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2728,
+      "sha256": "58d7c9a04a8d60ab3471fb6d4716167b232709d4ac2683fad3663322882ef477"
+    }
+  ]
+}
